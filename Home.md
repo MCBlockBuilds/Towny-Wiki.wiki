@@ -1,4 +1,4 @@
-### Welcome to the MCBlockBuilds Towny Wiki! 
+### Intro
 
 ***
 
