@@ -8,6 +8,6 @@ To start learning the basics of the game mode we recommend reading our short exp
 Towny creates the structure of towns and nations inside of Minecraft. Towns are protected areas of land that can are owned and started by a **mayor**. Mayors have the ability to change many settings and aspects of the town as well as invite and manage its members or **citizens**. Nations are groups of towns that chose to work together and can share common resources like money and land.  
 All towns and nations are divided up into **town blocks** which are equal to one Minecraft chunk. You can view chunks in the world by pressing F3 and G on your keyboard at the same time.  
 
-This was a basic overview of towny but there is much more to it, to continue your journey into the world of towny click below to go onto the next page.
+This was a basic overview of towny but there is much more to it, to learn more click below to go onto the next page.
 
 Next section: [Getting Started]()
