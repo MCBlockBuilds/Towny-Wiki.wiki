@@ -4,6 +4,10 @@ In towny, you can join or create a town or be a nomad which means you aren't par
 
 In this section, we will go over joining and creating a town.
 
+Jump to:
+* [Joining A Town](#joining-a-town)
+* [Starting A Town](#starting-a-town)
+
 
 ## Joining a town
 
