@@ -11,4 +11,4 @@ All towns and nations are divided up into **town blocks**, which are equal to on
 
 This was a basic overview of towny but there is much more to it! To learn more click below to go onto the next page.
 
-Next section: [Getting Started]()
+Next section: [Getting Started](https://github.com/MCBlockBuilds/Towny-Wiki/wiki/Getting-Started)
