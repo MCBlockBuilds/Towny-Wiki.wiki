@@ -25,7 +25,9 @@ To leave a town run `/town leave`, you will be asked to confirm by typing `/conf
 Most towns will put town blocks up for sale as **plots**, plots are essentially the same as a town block except they are put up for sale by the mayor and are available to claim for citizens of a town. To claim a plot find one that says it's for sale when you walk into it (remember that a plot is equal to one chunk and chunks can be shown by pressing F3 and G on your keyboard) and type `/plot claim`, you will be asked to confirm the action with /confirm.
 
 **An Example of a plot for sale**
-![An example of a plot for sale](https://media.mcblockbuilds.net/images/plotfs.png)  
+![An example of a plot for sale](https://media.mcblockbuilds.net/images/plotfs.png)
+
+Once you have joined a town of your choice, learn how the town operates anbd what you can do [here](https://github.com/MCBlockBuilds/Towny-Wiki/wiki/Living-In-A-Town)
 
 
 ## Starting a town  
@@ -36,4 +38,4 @@ To start a town you will need two main things:
 
 Once you meet those requirements find the chunk that you want to use as your home chunk. Then stand on the block you want to be the spawn of your town and run `/town new <name>`, you will be asked to confirm with /confirm and after running it you should get a message in chat saying a town has been created.   
 
-Starting a town is just the beginning, being a mayor has a lot more to it, you can continue to learn more about running a town [here](#)
+Starting a town is just the beginning, being a mayor has a lot more to it, you can continue to learn more about running a town [here](https://github.com/MCBlockBuilds/Towny-Wiki/wiki/Owning-A-Town)
