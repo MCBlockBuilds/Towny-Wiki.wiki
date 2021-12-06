@@ -12,3 +12,8 @@ To join a town you will need to find one that is either open to all players or i
 
 To join a town that is open to other players run `/town join <name>`
 
+To join a town that is closed you will need to ask the mayor of the town or one of the associates of the town to send an invite, when you receive an invite you will be asked to confirm with /confirm
+
+To leave a town run `/town leave`, you will be asked to confirm by typing `/confirm`  
+![Town Confirm Message](https://media.mcblockbuilds.net/images/confirm_towny.png)
+
