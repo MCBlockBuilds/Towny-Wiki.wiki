@@ -34,4 +34,5 @@ To start a town you will need two main things...
 * At least $3000
 * An open area preferably not next to other towns
 
-Once you meet those requirements find the chunk that you want to use as your starting (home) chunk. Stand on the block you want to be the spawn of your town and run `/town new <name>`, you will be asked to confirm with /confirm and after running it you should get a message in chat saying a town has been created. Starting a town is just the beginning, being a mayor has a lot more to it, you can continue to learn more about running a town [here](#)
+Once you meet those requirements find the chunk that you want to use as your home chunk. Then stand on the block you want to be the spawn of your town and run `/town new <name>`, you will be asked to confirm with /confirm and after running it you should get a message in chat saying a town has been created.   
+Starting a town is just the beginning, being a mayor has a lot more to it, you can continue to learn more about running a town [here](#)
