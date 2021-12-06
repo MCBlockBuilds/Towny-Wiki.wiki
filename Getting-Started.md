@@ -34,7 +34,7 @@ Once you have joined a town of your choice, learn how the town operates anbd wha
 
 To start a town you will need two main things:
 * At least $3000
-* An open area preferably not next to other towns (find a random location on the map by clicking the **Random TP** Npc at `/Spawn`)
+* An open area preferably not next to other towns (find a random location on the map by clicking the **Random TP** Npc at `/spawn`)
 
 Once you meet those requirements find the chunk that you want to use as your home chunk. Then stand on the block you want to be the spawn of your town and run `/town new <name>`, you will be asked to confirm with /confirm and after running it you should get a message in chat saying a town has been created.   
 
