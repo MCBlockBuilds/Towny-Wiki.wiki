@@ -21,6 +21,7 @@ To leave a town run `/town leave`, you will be asked to confirm by typing `/conf
 Most towns will put town blocks up for sale as **plots**, plots are essentially the same as a town block except they are put up for sale by a mayor and are available to claim for citizens of a town. To claim a plot find one that says it's for sale when you walk into it (remember that a plot is equal to one chunk and chunks can be shown by pressing F3 and G on your keyboard) and type `/plot claim`, you will be asked to confirm the action with /confirm.
 
 **An Example of a plot for sale**
-![An example of a plot for sale](https://media.mcblockbuilds.net/images/plotfs.png)
+![An example of a plot for sale](https://media.mcblockbuilds.net/images/plotfs.png)  
+
 
 ## Starting a town
