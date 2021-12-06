@@ -2,3 +2,4 @@
 
 * [Home/Intro](https://github.com/MCBlockBuilds/Towny-Wiki/wiki)
 * [Getting Started](https://github.com/MCBlockBuilds/Towny-Wiki/wiki/Getting-Started)
+* [Owning A Town](https://github.com/MCBlockBuilds/Towny-Wiki/wiki/Owning-A-Town)
