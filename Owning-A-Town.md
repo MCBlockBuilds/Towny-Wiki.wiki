@@ -1,0 +1,1 @@
+info on how to be a mayor
