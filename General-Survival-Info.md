@@ -38,7 +38,7 @@ Chest shops are a great way to make money on the server. They work by allowing y
 
 To get started with chest shops you will need a sign and a chest. Place the items you want to sell inside of the chest and then place a sign on it.  
 
-Chest shops can be configured to allow others to buy
+Chest shops can be configured to allow others to buy from the chest 
 
 
 **First Line:** Blank  
