@@ -5,18 +5,19 @@ Besides Towny, we also offer a few other features such as jobs, chest shops, set
 
 Jump To: 
 * [Jobs](#jobs)
-* [Chest Shops](#chest-shops)
+* [Chest Shops (Player Shops)](#chest-shops)
 * [Sethomes](#sethomes)
 * [Server sell and buy shop](#server-sell-and-buy-shop)
 
+
 # Jobs 
 
-Jobs allow you to make money from doing common tasks like farming or mining. They are a great way to make an easy income.  
+Jobs allow you to make money from doing common tasks like farming or mining. They are a great way to make an easy income on the server.  
 
 You can view available jobs by doing `/jobs browse`, this will open a GUI that you can choose and view info on jobs.  
-To view info on a job _left-click_ its icon  
-To join a job _right-click_ on its icon  
-To leave a job _middle-click_ its icon  
+To view info on a job **_left-click_** its icon  
+To join a job **_right-click_** on its icon  
+To leave a job **_middle-click_** its icon  
 
 The jobs you can choose from include...
 * Builder
@@ -28,7 +29,7 @@ The jobs you can choose from include...
 * Brewer
 * Crafter
 * Enchanter
-* Woodcutter 
+* Woodcutter  
 
 
 # Chest Shops
