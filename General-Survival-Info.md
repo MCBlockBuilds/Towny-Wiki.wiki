@@ -32,6 +32,20 @@ The jobs you can choose from include...
 * Woodcutter  
 
 
-# Chest Shops
+# Chest Shops  
+
+Chest shops are a great way to make money on the server. They work by allowing you to sell items inside a chest to other players. They can also be used to buy items from others that are willing to sell. 
+
+To get started with chest shops you will need a sign and a chest. Place the items you want to sell inside of the chest and then place a sign on it.  
+
+Chest shops can be configured to allow others to buy
+
+
+**First Line:** Blank  
+**Second Line:** Amount you want to sell per click  
+**Third Line:** B SellPrice or S BuyPrice
+
+
+
 # Sethomes
 # Server Sell and Buy Shop
