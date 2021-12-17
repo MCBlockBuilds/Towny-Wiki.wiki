@@ -9,7 +9,28 @@ Jump To:
 * [Sethomes](#sethomes)
 * [Server sell and buy shop](#server-sell-and-buy-shop)
 
-# Jobs
+# Jobs 
+
+Jobs allow you to make money from doing common tasks like farming or mining. They are a great way to make an easy income.  
+
+You can view available jobs by doing `/jobs browse`, this will open a GUI that you can choose and view info on jobs.  
+To view info on a job _left-click_ its icon  
+To join a job _right-click_ on its icon  
+To leave a job _middle-click_ its icon  
+
+The jobs you can choose from include...
+* Builder
+* Miner
+* Hunter
+* Explorer
+* Fisherman
+* Farmer
+* Brewer
+* Crafter
+* Enchanter
+* Woodcutter 
+
+
 # Chest Shops
 # Sethomes
 # Server Sell and Buy Shop
