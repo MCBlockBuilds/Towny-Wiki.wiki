@@ -34,25 +34,32 @@ The jobs you can choose from include...
 
 # Chest Shops  
 
-Chest shops are a great way to make money on the server. They work by allowing you to sell items inside a chest to other players. They can also be used to buy items from others that are willing to sell. 
+Chest shops are a great way to make money on the server. They work by allowing you to sell items inside a chest to other players. They can also be used to buy items from others that are willing to sell.  
 
-To get started with chest shops you will need a sign and a chest. Place the items you want to sell inside of the chest and then place a sign on it.  
+To get started with chest shops you will need a sign and a chest. Place the chest and then place a sign on it.  
 
-Chest shops can be configured to allow others to buy from the chest (buy) or allow others to sell to the owner of the chest (sell)  
+Chest shops can be configured to allow others to buy from the chest or allow others to sell to the owner of the chest.
 
 **The following are different ways to configure a chest shop sign:**  
-
 
 ### Buy shop (You sell to the player and make money)  
 
 ![An example of a buy shop sign](https://media.mcblockbuilds.net/images/buy_diamond.png)  
-**First Line:** Blank (Will be filled with your name)  
+**First Line:** Blank (Will be filled with your name if you don't put it)   
 **Second Line:** Amount you want to sell per click of the sign  
 **Third Line:** Price to sell items at. Formatted as `B 10` where 10 is the price  
-**Fourth Line** Item name or ? (? makes it so an item in the chest already is set to the item to sell. You can also right-click the sign with an item to set it)   
-After you place finish editing the sign it should display the following:
-![An example of a sign after being placed](https://media.mcblockbuilds.net/images/buy_placed1.png)
+**Fourth Line** Item name or ? (? makes it so an item in the chest already is set to the item to sell. You can also right-click the sign with an item to set it)  
+After you finish editing the sign it should display the following:  
+![An example of a sign after being placed](https://media.mcblockbuilds.net/images/buy_placed1.png)  
 
+### Sell shop (You sell to the player and make money)  
 
+![An example of a buy shop sign](https://media.mcblockbuilds.net/images/buy_diamond.png)  
+**First Line:** Blank or your name (Will be filled with your name if you don't put it)  
+**Second Line:** Amount you want to buy from a player per click of the sign  
+**Third Line:** Price to buy items at. Formatted as `S 10` where 10 is the amount you will pay to the player selling    
+**Fourth Line** Item name or ? (? makes it so an item in the chest already is set to the item to sell. You can also right-click the sign with an item to set it)  
+After you finish editing the sign it should display the following:  
+![An example of a sign after being placed](https://media.mcblockbuilds.net/images/buy_placed1.png)  
 # Sethomes
 # Server Sell and Buy Shop
