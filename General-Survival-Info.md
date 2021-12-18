@@ -47,7 +47,7 @@ Chest shops can be configured to allow others to buy from the chest or allow oth
 ![An example of a buy shop sign](https://media.mcblockbuilds.net/images/buy_diamond.png)  
 **First Line:** Blank (Will be filled with your name if you don't put it)   
 **Second Line:** Amount you want to sell per click of the sign  
-**Third Line:** Price to sell items at. Formatted as `B 10` where 10 is the price  
+**Third Line:** Price to sell items at. Formatted as `B 10` where 10 is the price **or** `B Free` which allows you to give away items for free  
 **Fourth Line** Item name or ? (? makes it so an item in the chest already is set to the item to sell. You can also right-click the sign with an item to set it)  
 After you finish editing the sign it should display the following:  
 ![An example of a sign after being placed](https://media.mcblockbuilds.net/images/buy_placed1.png)  
@@ -55,17 +55,24 @@ Q 1 shows that the chest is selling 1 item per click
 C 4 shows that there are 4 items available in the chest  
 B 100 shows the buy price
 
+***
+
 ### Sell shop (You buy from other players and the player selling to you makes money)  
 
 ![An example of a sell shop sign](https://media.mcblockbuilds.net/images/sell_diamond.png)  
 **First Line:** Blank or your name (Will be filled with your name if you don't put it)  
 **Second Line:** Amount you want to buy from a player per click of the sign  
-**Third Line:** Price to buy items at. Formatted as `S 10` where 10 is the amount you will pay to the player selling    
+**Third Line:** Price to buy items at. Formatted as `S 10` where 10 is the amount you will pay to the player selling **or** `S Free` which allows others to give items to you for free  
 **Fourth Line** Item name or ? (? makes it so an item in the chest already is set to the item to sell. You can also right-click the sign with an item to set it)  
 After you finish editing the sign it should display the following:  
 ![An example of a sign after being placed](https://media.mcblockbuilds.net/images/sell_placed.png)  
 Q 1 shows that the chest is selling 1 item per click  
 C 4 shows that there are 4 items available in the chest  
-S 100 shows the sell price
+S 100 shows the sell price  
+
+### Buy and sell shop (Identical to those above except it can sell and buy at the same time)  
+
+![An example of a buy and sell sign](https://media.mcblockbuilds.net/images/buy_and_sell.png)  
+These signs have identical fields except for the third line where instead of just `B 100` or `S 100` you can put `B 100 : S100` which allows for you to buy and sell with a chest.
 # Sethomes
 # Server Sell and Buy Shop
