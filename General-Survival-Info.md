@@ -40,14 +40,18 @@ To get started with chest shops you will need a sign and a chest. Place the item
 
 Chest shops can be configured to allow others to buy from the chest (buy) or allow others to sell to the owner of the chest (sell)  
 
-The following are different ways to configure a chest shop sign
+**The following are different ways to configure a chest shop sign:**  
 
-Buy shop (You sell to the player and make money)
 
-**First Line:** Blank  
-**Second Line:** Amount you want to sell per click  
-**Third Line:** B SellPrice or S BuyPrice
+### Buy shop (You sell to the player and make money)  
 
+![An example of a buy shop sign](https://media.mcblockbuilds.net/images/buy_diamond.png)  
+**First Line:** Blank (Will be filled with your name)  
+**Second Line:** Amount you want to sell per click of the sign  
+**Third Line:** Price to sell items at. Formatted as `B 10` where 10 is the price  
+**Fourth Line** Item name or ? (? makes it so an item in the chest already is set to the item to sell. You can also right-click the sign with an item to set it)   
+After you place finish editing the sign it should display the following:
+![An example of a sign after being placed](https://media.mcblockbuilds.net/images/buy_placed.png)
 
 
 # Sethomes
