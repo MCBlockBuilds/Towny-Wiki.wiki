@@ -51,7 +51,7 @@ Chest shops can be configured to allow others to buy from the chest (buy) or all
 **Third Line:** Price to sell items at. Formatted as `B 10` where 10 is the price  
 **Fourth Line** Item name or ? (? makes it so an item in the chest already is set to the item to sell. You can also right-click the sign with an item to set it)   
 After you place finish editing the sign it should display the following:
-![An example of a sign after being placed](https://media.mcblockbuilds.net/images/buy_placed.png)
+![An example of a sign after being placed](https://media.mcblockbuilds.net/images/buy_placed1.png)
 
 
 # Sethomes
