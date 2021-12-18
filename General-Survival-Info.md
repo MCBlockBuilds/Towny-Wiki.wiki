@@ -51,6 +51,9 @@ Chest shops can be configured to allow others to buy from the chest or allow oth
 **Fourth Line** Item name or ? (? makes it so an item in the chest already is set to the item to sell. You can also right-click the sign with an item to set it)  
 After you finish editing the sign it should display the following:  
 ![An example of a sign after being placed](https://media.mcblockbuilds.net/images/buy_placed1.png)  
+Q 1 shows that the chest is selling 1 item per click  
+C 4 shows that there are 4 items available in the chest  
+B 100 shows the buy price
 
 ### Sell shop (You buy from other players and the player selling to you makes money)  
 
@@ -61,5 +64,8 @@ After you finish editing the sign it should display the following:
 **Fourth Line** Item name or ? (? makes it so an item in the chest already is set to the item to sell. You can also right-click the sign with an item to set it)  
 After you finish editing the sign it should display the following:  
 ![An example of a sign after being placed](https://media.mcblockbuilds.net/images/sell_placed.png)  
+Q 1 shows that the chest is selling 1 item per click  
+C 4 shows that there are 4 items available in the chest  
+S 100 shows the sell price
 # Sethomes
 # Server Sell and Buy Shop
