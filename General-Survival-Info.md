@@ -75,9 +75,20 @@ S 100 shows the sell price
 
 ![An example of a buy and sell sign](https://media.mcblockbuilds.net/images/buy_and_sell.png)  
 These signs have identical fields except for the third line where instead of just `B 100` or `S 100` you can put `B 100 : S100` which allows for you to buy and sell with a chest.
-# Sethomes
-# Server Sell and Buy Shop
 
+
+# Sethomes
+Have you found a cool structure or did you make a farm far away from home?  You can save these locations and teleport to them at anytime with ``/home``.  By default, you can set up to 5 individual homes, but by voting for the server ``/vote`` you can earn up to 30!
+
+Commands:
+**Save Location** /Sethome <name>
+**Delete Location** /Delhome <name>
+**Return To Location** /Home <name>
+**List Saves** /Homes
+
+
+# Server Sell and Buy Shop
+If you are only looking for some basic items or the item you want isn't for sale by any players you can try the server shop.  Use ``/shop`` to access the menu and there will be a few categories of items.  The hopper in the corner is a list of sellable items.  Click the items you want to buy or sell to do so, or do ``/sell hand`` or ``/sell all`` to sell what you holding or any sellable item in your inventory.
 
 # Auction House
-Along with the other shop systems above, we also support and auction house.  Players can buy and sell, as well as browse available items.  To view the listings on the Auction House do ``/ah``, and to list your own items do ``/ah sell <price>`` and hold the item you want to sell.  Auction house items will eventually expire after 30 days of being up.
+Along with the other shop systems above, we also support an auction house.  Players can buy and sell, as well as browse available items.  To view the listings on the Auction House do ``/ah``, and to list your own items do ``/ah sell <price>`` and hold the item you want to sell.  Auction house items will eventually expire after 30 days of being up.
