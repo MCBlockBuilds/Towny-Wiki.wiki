@@ -1,13 +1,14 @@
 # General Survival Info and Commands 
 
 
-Besides Towny, we also offer a few other features such as jobs, chest shops, set homes, and a server shop to make the Towny Survival experience more fun. This page goes over these features and their related commands.
+Besides Towny, we also offer many other features such as jobs, chest shops, set homes, auction house, server shop, and many more to make the Towny Survival experience more fun. This page goes over these features and their related commands.
 
 Jump To: 
 * [Jobs](#jobs)
 * [Chest Shops (Player Shops)](#chest-shops)
 * [Sethomes](#sethomes)
-* [Server sell and buy shop](#server-sell-and-buy-shop)
+* [Server Shop](#server-sell-and-buy-shop)
+* [Auction House](#auction-house)
 
 
 # Jobs 
@@ -76,3 +77,7 @@ S 100 shows the sell price
 These signs have identical fields except for the third line where instead of just `B 100` or `S 100` you can put `B 100 : S100` which allows for you to buy and sell with a chest.
 # Sethomes
 # Server Sell and Buy Shop
+
+
+# Auction House
+Along with the other shop systems above, we also support and auction house.  Players can buy and sell, as well as browse available items.  To view the listings on the Auction House do ``/ah``, and to list your own items do ``/ah sell <price>`` and hold the item you want to sell.  Auction house items will eventually expire after 30 days of being up.
